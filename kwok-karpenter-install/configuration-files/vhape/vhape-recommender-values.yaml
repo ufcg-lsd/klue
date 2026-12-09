@@ -1,0 +1,10 @@
+# Overrides for the vhape-recommender-chart when installed by KLUE.
+# The chart defaults (4 CPU / 8Gi requests) do not fit in the Minikube
+# cluster created by create-cluster.sh (4 CPU / 6g), so the pod would stay Pending.
+resources:
+  requests:
+    cpu: 250m
+    memory: 512Mi
+  limits:
+    cpu: "1"
+    memory: 2Gi

@@ -1,0 +1,18 @@
+# The VHAPE recommender serves its metrics (including
+# vhape_recommender_recommendation_{target,lowerbound,upperbound}) on its
+# "metrics" port (:8942/metrics). Its chart only adds prometheus.io/* annotations,
+# which the Prometheus Operator ignores, and ships no Service, so a PodMonitor
+# selects the recommender pods directly.
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: vhape-recommender
+  namespace: kube-system
+spec:
+  podMetricsEndpoints:
+    - interval: 30s
+      port: metrics
+      path: /metrics
+  selector:
+    matchLabels:
+      app: vhape-recommender

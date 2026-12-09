@@ -98,3 +98,11 @@ chmod +x setup-vpa.sh
 kubectl rollout status deployment/vpa-admission-controller -n kube-system
 kubectl rollout status deployment/vpa-recommender -n kube-system
 kubectl rollout status deployment/vpa-updater -n kube-system
+
+# -----------------------------
+# VHAPE configuration
+# -----------------------------
+
+chmod +x setup-vhape.sh
+
+./setup-vhape.sh # chart versions come from VHAPE_RECOMMENDER_VERSION / VHAPE_WATCHER_VERSION in ../.env
