@@ -200,6 +200,7 @@ kubectl delete no --all
 - **Julia da Silva Leal – Undergraduate Student, Federal University of Campina Grande (UFCG)**  
 - **Anthony Willy Miranda Pereira – Undergraduate's Student, Federal University of Campina Grande (UFCG)**
 - **Bruno Grangeiro Bonifácio – Master's Student, Federal University of Campina Grande (UFCG)**
+- **Caetano Albuquerque – Master's Graduate in Computer Science, Federal University of Campina Grande (UFCG)**
 - **Giovanni Farias – Federal University of Campina Grande (UFCG)**  
 - **Fábio Morais – Federal University of Campina Grande (UFCG)**  
 - **Thiago Emmanuel Pereira – Federal University of Campina Grande (UFCG)**  
